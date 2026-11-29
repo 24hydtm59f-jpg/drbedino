@@ -1407,7 +1407,7 @@ footer .bot{font-size:11px;font-weight:300}
 @media(max-width:900px){.angal{grid-template-columns:minmax(0,1fr)}}
 .hsvg{align-items:stretch}.hsv{height:100%;box-sizing:border-box}.hsvt{flex:1;min-height:100%}.hsvt b{min-height:2.6em;line-height:1.3;display:flex;align-items:flex-start}.hsvt em{margin-top:auto!important;padding-top:8px}
 
-/* Revisione 60 — versione pubblica: nasconde segnaposto e dati da verificare */
+/* Revisione 71 — versione pubblica: nasconde segnaposto e dati da verificare */
 .tmp,.vfy,.arph,.todo{display:none!important}
 .nums2{display:none!important}
 .cv2row:has(>.angal):not(:has(img)){display:none!important}
@@ -1416,6 +1416,221 @@ footer .bot{font-size:11px;font-weight:300}
 .pdin:has(>.arph){grid-template-columns:minmax(0,1fr)}
 /* footer verso il verde del sito */
 footer{background:#4a6964!important}
+
+
+/* ===== Revisione 70: telefono, revisione completa ===== */
+.cv2areas .it,.hb{font-style:normal}
+footer a.fct{color:inherit;text-decoration:none}
+.menu .hbg{display:none}
+nav .mq{display:none}
+@media(max-width:600px){
+ :root{--mintd:#33705d}
+ html{-webkit-text-size-adjust:100%}
+ body{-webkit-tap-highlight-color:rgba(148,209,190,.25)}
+ /* testo */
+ main p{font-size:16px!important;line-height:1.62!important;font-weight:400!important;color:#4f636d}
+ main li{font-size:15.5px!important;line-height:1.55!important;font-weight:400!important}
+ main h1{font-size:31px!important;line-height:1.15!important;letter-spacing:.02em!important}
+ main h2{font-size:23px!important;line-height:1.25!important;font-weight:400!important;letter-spacing:.02em!important}
+ main h3{font-size:18px!important;line-height:1.3!important}
+ .kick{font-size:13px!important;font-weight:600!important;letter-spacing:.04em!important;color:#33705d!important}
+ .hero2 h1{font-size:34px!important;letter-spacing:.06em!important}
+ .hero2 .lead{font-size:16.5px!important;line-height:1.5!important;margin:12px 0 6px!important}
+ .hero2 .lead2{font-size:15.5px!important;margin-bottom:20px!important}
+ .hero2 .veil{background:linear-gradient(180deg,rgba(255,255,255,.3) 0%,rgba(255,255,255,.82) 42%,rgba(255,255,255,.95) 100%)!important}
+ .hero2 .txt{padding:150px 0 28px!important}
+ /* bottoni */
+ main .btn{min-height:48px!important;font-size:15.5px!important;font-weight:500!important;display:inline-flex;align-items:center;justify-content:center;text-align:center}
+ .hero2 .cta{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px!important}
+ .hero2 .cta .btn{padding-left:8px!important;padding-right:8px!important;font-size:15px!important;white-space:nowrap}
+ .cv3tx .btn,.pform .btn,.hero .btn{width:100%}
+ main .lk{min-height:44px;display:inline-flex!important;align-items:center}
+ .head .more{min-height:44px;display:inline-flex;align-items:center}
+ .atab{min-height:44px;padding-top:10px!important;padding-bottom:10px!important;font-size:15px!important}
+ .calbtn{min-height:44px}
+ .infob{min-height:44px;font-size:14.5px!important}
+ main summary{min-height:44px;display:flex!important;align-items:center}
+ details.faq summary{min-height:56px;padding-top:12px!important;padding-bottom:12px!important;font-size:16px!important;font-weight:500!important}
+ /* testi piccoli: minimo 14px */
+ .pdin li,.pdin .cvul li{font-size:15px!important}
+ .cv3dl dt,label,.pform label{font-size:14.5px!important}
+ .cv3dl dd{font-size:15.5px!important;font-weight:400!important}
+ figcaption{font-size:13px!important}
+ .pdate b,.pdate span{font-size:14px!important}
+ .dates4 *{font-size:max(14px,1em)}
+ .hsvg em,.hsvg .meta{font-size:14px!important}
+ #b-route{font-size:14.5px!important;color:var(--ink)!important}
+ #b-route a.tel{display:flex;align-items:center;justify-content:center;margin-top:10px;min-height:48px;border:1px solid var(--mint);border-radius:4px;color:var(--ink)!important;font-weight:500;text-decoration:none}
+ .pform .note,.pform small,.pform p{font-size:14px!important}
+ .pform input,.pform select{font-size:16px!important;min-height:48px}
+ .rev p{color:var(--ink)!important}
+ /* titoli con sottotitolo */
+ .head{flex-wrap:wrap;row-gap:6px}
+ .head h2 .hb{display:none}
+ .head h2>span{display:block;margin-top:2px}
+ /* sezioni */
+ main .sec{padding-top:40px!important;padding-bottom:40px!important}
+ .vg>.ph{height:210px!important}
+ .me .pic{height:250px!important}
+ /* chi sono */
+ .cv3h{grid-template-columns:minmax(0,1fr)!important;gap:12px!important;padding-top:16px!important;padding-bottom:28px!important}
+ .cv3pic{height:250px!important}
+ .cv2areas{display:flex;flex-wrap:wrap;gap:8px!important;margin-bottom:20px!important}
+ .cv2areas span{display:none}
+ .cv2areas .it{background:var(--aqua);color:var(--ink);padding:6px 10px;border-radius:4px;font-size:14px}
+ .aph.mos,.aph.mos.flip{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;grid-template-rows:none!important;grid-auto-rows:200px!important}
+ .aph.mos>:nth-child(n),.aph.mos.flip>:nth-child(n){grid-column:auto!important;grid-row:auto!important;height:auto!important}
+ .cv2tl li{grid-template-columns:minmax(0,1fr)!important;gap:2px!important}
+ .cv2tl b{font-size:14.5px!important}
+ /* intestazione */
+ header .wrap{min-height:62px}
+ .brand img{height:38px!important}
+ .brand b{font-size:13.5px!important}
+ .brand i{font-size:11.5px!important}
+ header>.wrap>.btn{min-height:40px!important;padding:0 14px!important;font-size:14.5px!important}
+ .menu{width:44px;height:44px;padding:0!important;display:inline-flex!important;align-items:center;justify-content:center;margin-right:-8px}
+ .menu .mtx{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ .menu .hbg{display:block;width:26px;height:26px}
+ .menu .hbg path{transition:transform .25s ease,opacity .2s ease;transform-origin:12px 12px}
+ .menu[aria-expanded=true] .l1{transform:translateY(5px) rotate(45deg)}
+ .menu[aria-expanded=true] .l2{opacity:0}
+ .menu[aria-expanded=true] .l3{transform:translateY(-5px) rotate(-45deg)}
+ nav.open{box-shadow:0 18px 30px -18px rgba(70,86,94,.35);padding-bottom:20px!important}
+ nav.open a:not(.btn):not(.mqw){font-size:17px!important;min-height:52px;display:flex!important;align-items:center;border-bottom:1px solid #e6efed!important;padding:0 4px!important;color:var(--ink)!important}
+ nav.open a.on{border-left:3px solid var(--mint)!important;padding-left:12px!important}
+ nav.open .mq{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;margin-top:16px}
+ nav.open .mq .btn{min-height:48px;display:flex;align-items:center;justify-content:center;font-size:15.5px}
+ nav.open .mqw{display:flex;align-items:center;justify-content:center;min-height:48px;padding:0 18px;border:1px solid var(--mint);border-radius:4px;color:var(--ink);text-decoration:none;font-weight:500}
+ /* piè di pagina compatto */
+ footer{padding:22px 0 14px!important}
+ footer .g{display:grid!important;grid-template-columns:auto minmax(0,1fr);gap:4px 16px!important;align-items:start}
+ footer .flogo img{height:46px!important}
+ footer .ct{font-size:14px!important;line-height:1.55!important;padding:0!important;border:0!important}
+ footer .ct a.fct{display:inline-block;padding:3px 0}
+ footer .ct .icons{margin-top:6px;gap:2px}
+ footer .ct .icons a{width:40px!important;height:40px!important;margin-left:-10px}
+ footer .ct .icons a+a{margin-left:0}
+ footer .lk{grid-column:1/-1;display:flex;gap:4px 18px;flex-wrap:wrap;margin-top:6px}
+ footer .lk br{display:none}
+ footer .lk a{font-size:13.5px!important;padding:8px 0;display:inline-block}
+ footer .bot{font-size:12px!important;margin-top:6px!important;padding-top:10px!important;line-height:1.5}
+
+ .dss,.dss *{font-size:14px!important}
+ .dsel{padding:14px 16px!important;min-height:64px}
+ #b-route a.tel::before{content:"Chiama ";margin-right:4px}
+ footer .ct a.fct{padding:8px 0!important}
+ .pubs p,.cvpub p,.cv2pub p,main p i{font-size:13.5px}
+ .dates4 .ds,.dates4 [class*=sede]{font-size:14px!important}
+
+ .d4{grid-template-columns:auto auto minmax(0,1fr)!important;column-gap:8px!important;row-gap:4px!important;align-items:center!important}
+ .d4 .d{grid-column:1/-1}
+ .d4 .c{grid-column:1;padding-left:28px;font-size:14px!important}
+ .d4 .n{grid-column:2/-1;padding-left:0!important;text-align:left!important;white-space:normal!important;font-size:14px!important}
+ .d4 .n::before{content:"· ";color:var(--mint)}
+ #p-prenota form button.btn[type=submit],#p-prenota button.btn[type=submit]{width:100%!important;max-width:none!important;justify-content:center!important}
+ footer .ct{line-height:1.45!important}
+ footer .ct a.fct{padding:5px 0!important}
+ footer .ct .icons{margin-top:2px!important}
+ footer .lk{margin-top:2px!important}
+}
+@media(max-width:380px){
+ .d4{padding:10px 8px!important}
+ .d4 .d .cvi{display:none}
+ .d4 .c,.d4 .n{padding-left:0!important}
+ .atab{padding-left:7px!important;padding-right:7px!important;font-size:14.5px!important}
+ .hero2 .cta .btn{font-size:14px!important;padding-left:4px!important;padding-right:4px!important}
+ header>.wrap>.btn{padding:0 10px!important;font-size:14px!important}
+}
+
+/* ===== Revisione 72: telefono denso, meno scorrimento ===== */
+@media(max-width:600px){
+ main .sec{padding-top:28px!important;padding-bottom:28px!important}
+ main h2{margin-bottom:10px!important}
+ .ptitle h1{margin:0!important}
+ .wrap.ptitle{padding-top:20px!important;padding-bottom:4px!important}
+ /* home: copertina */
+ .hero2 .txt{padding:96px 0 20px!important}
+ .hero2 .lead2{display:none}
+ .hero2 .lead{margin-bottom:16px!important}
+ /* home: date 2x2 */
+ .next .head{margin-bottom:12px!important}
+ .dates4{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;gap:8px!important;border-top:0!important}
+ .d4{display:block!important;border:1px solid var(--line)!important;border-radius:4px;padding:10px 12px!important}
+ .d4 .d{font-size:16px!important;margin-bottom:4px}
+ .d4 .d .cvi{width:18px;height:18px}
+ .d4 .c{padding-left:0!important;font-size:14px!important}
+ .d4 .n{display:block;padding-left:24px!important;font-size:13.5px!important;color:var(--slate)}
+ .d4 .n::before{content:none!important}
+ /* home: prestazioni in righe */
+ .hsvg{display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:8px!important}
+ .hsv{padding:12px 14px!important;gap:12px!important;align-items:center!important}
+ .hsvi .cvi{width:40px!important;height:40px!important;padding:8px!important}
+ .hsvt>span{display:none!important}
+ .hsvt b{font-size:16px!important;margin-bottom:2px}
+ .hsvt em{font-size:14px!important}
+ /* home: reparto */
+ .sec.soft .wide{aspect-ratio:21/9!important}
+ .sec.soft .vg{margin-top:16px!important}
+ .sec.soft .vg>.ph{display:none!important}
+ /* home: chi sono */
+ .about-home .me{display:grid!important;grid-template-columns:92px minmax(0,1fr)!important;gap:14px!important;align-items:start}
+ .about-home .me .pic{height:150px!important}
+ .about-home .mefacts,.about-home .mequote{display:none!important}
+ .about-home .homel{margin:8px 0 14px!important}
+ .about-home .homel li{font-size:14.5px!important;gap:8px!important;margin-bottom:6px!important}
+ .about-home .homel .cvi{width:28px!important;height:28px!important;padding:5px!important;flex:none}
+ .about-home .btn{width:100%}
+ .about-home h2 .lt{display:block}
+ /* home: recensioni */
+ .rev p{display:none}
+ .revl{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;gap:8px!important}
+ .revc{padding:12px!important;gap:10px!important}
+ .revc em,.revc>svg:last-child{display:none!important}
+ .revc b{font-size:14.5px!important;line-height:1.3}
+ .revc .cvi{width:32px!important;height:32px!important;padding:6px!important;flex:none}
+ /* home: loghi in riga */
+ .sec:has(>.logos){padding:20px 0!important}
+ .logos{display:flex!important;justify-content:space-between;align-items:center;gap:8px!important}
+ .logos img{height:38px!important;width:auto!important;max-width:19%;min-width:0}
+ /* chi sono */
+ .cv3pic{height:210px!important}
+ .cv3dl>div{padding:8px 0!important}
+ .cv2row{padding:22px 0!important;gap:10px!important}
+ .aph.mos,.aph.mos.flip{grid-auto-rows:150px!important}
+ .cv2tl{gap:14px!important}
+ .pubimg{display:none!important}
+ /* prenota */
+ #dates2{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;gap:8px!important;margin-bottom:12px!important}
+ .dsel{padding:10px 12px!important;min-height:0}
+ .dsd{font-size:16px!important}
+ .dsn{font-size:13.5px!important}
+ .psteps{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px 12px!important;margin-bottom:20px!important}
+ .psteps li{font-size:14px!important;align-items:flex-start!important;gap:8px!important}
+ .psteps .cvi{width:32px!important;height:32px!important;padding:7px!important;flex:none}
+ /* sedi */
+ .scph{aspect-ratio:auto!important;height:140px}
+ .scb{padding:16px!important}
+ .sch{padding-bottom:10px!important}
+
+ .atrk{align-items:flex-start!important;transition:height .3s ease}
+ .asl .afoot{margin-top:16px!important}
+ .d4 .d{font-size:15px!important;white-space:nowrap}
+ .d4 .n{white-space:nowrap!important;overflow:hidden;text-overflow:ellipsis;font-size:13px!important}
+ .atabs{gap:0!important;flex-wrap:nowrap!important;overflow-x:auto;scrollbar-width:none}
+ .atab{padding-left:10px!important;padding-right:10px!important;flex:none}
+ .hsvt{display:flex!important;flex-direction:column;gap:2px}
+ .hsvt em{margin-top:0!important}
+ .about-home h2 .lt{display:none!important}
+ .about-home .homel li{margin-bottom:4px!important;line-height:1.4!important}
+
+ .hsvt b{min-height:0!important}
+ .hsvt em{padding-top:0!important}
+ .hsvt{min-height:0!important}
+}
+@media(max-width:380px){
+ .d4 .n,.d4 .c{padding-left:0!important}
+ .d4 .n{font-size:12.5px!important}
+}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Quanto dura una protesi d'anca?", "acceptedAnswer": {"@type": "Answer", "text": "Con i materiali e le tecniche attuali la grande maggioranza delle protesi funziona bene per oltre 20 anni. La durata dipende anche dall'età, dal peso e dal livello di attività del paziente."}}, {"@type": "Question", "name": "Quando si torna a camminare?", "acceptedAnswer": {"@type": "Answer", "text": "Di norma ci si alza e si inizia a camminare con l'aiuto dei fisioterapisti già il giorno dopo l'intervento, con un deambulatore o due bastoni, che si abbandonano progressivamente nelle settimane successive."}}, {"@type": "Question", "name": "Quanto dura il ricovero?", "acceptedAnswer": {"@type": "Answer", "text": "Il ricovero dura in genere pochi giorni e dipende dalle condizioni generali e dal recupero di ciascun paziente."}}, {"@type": "Question", "name": "Si può fare sport con una protesi d'anca?", "acceptedAnswer": {"@type": "Answer", "text": "Sì: camminata, bicicletta, nuoto e golf sono in genere consigliati. Gli sport con salti e impatti ripetuti vanno valutati caso per caso durante i controlli."}}, {"@type": "Question", "name": "Meglio operare un'anca alla volta o entrambe insieme?", "acceptedAnswer": {"@type": "Answer", "text": "Quando entrambe le anche sono gravemente compromesse e le condizioni generali lo permettono, la protesi bilaterale in un unico intervento consente un solo ricovero, una sola anestesia e un unico percorso di riabilitazione. L'indicazione si valuta insieme in visita."}}, {"@type": "Question", "name": "Quando serve l'intervento per una frattura?", "acceptedAnswer": {"@type": "Answer", "text": "Quando i frammenti sono scomposti, l'articolazione è coinvolta o la frattura è instabile. Molte fratture composte si trattano invece con un gesso o un tutore."}}, {"@type": "Question", "name": "Placche e viti vanno rimosse?", "acceptedAnswer": {"@type": "Answer", "text": "Nella maggior parte dei casi possono restare in sede per sempre. Si valuta la rimozione se danno fastidio o in situazioni particolari, di solito non prima di un anno."}}, {"@type": "Question", "name": "Quando potrò caricare sull'arto operato?", "acceptedAnswer": {"@type": "Answer", "text": "Dipende dal tipo di frattura e dalla tecnica: in alcuni casi il carico è consentito subito, in altri va concesso gradualmente nelle settimane successive."}}, {"@type": "Question", "name": "Quanto dura una protesi di ginocchio?", "acceptedAnswer": {"@type": "Answer", "text": "Con i materiali attuali la grande maggioranza delle protesi funziona bene per molti anni, spesso oltre 20. La durata dipende anche da età, peso e attività del paziente."}}, {"@type": "Question", "name": "Meglio protesi totale o monocompartimentale?", "acceptedAnswer": {"@type": "Answer", "text": "Dipende da quanto è estesa l'artrosi e dallo stato dei legamenti: la monocompartimentale è possibile solo quando il danno è limitato a una parte del ginocchio."}}, {"@type": "Question", "name": "Quando si torna a camminare?", "acceptedAnswer": {"@type": "Answer", "text": "Di norma si inizia a camminare con l'aiuto dei fisioterapisti già nei primi giorni dopo l'intervento, con un supporto che si abbandona progressivamente."}}, {"@type": "Question", "name": "L'infiltrazione è dolorosa?", "acceptedAnswer": {"@type": "Answer", "text": "Il fastidio è in genere modesto e di breve durata. La guida ecografica aiuta a ridurre il numero di tentativi e a rendere la procedura più precisa."}}, {"@type": "Question", "name": "Quante infiltrazioni servono?", "acceptedAnswer": {"@type": "Answer", "text": "Dipende dal farmaco e dalla patologia: alcuni trattamenti prevedono una singola seduta, altri un ciclo di più infiltrazioni a distanza di qualche settimana."}}, {"@type": "Question", "name": "Posso fare l'infiltrazione se prendo anticoagulanti?", "acceptedAnswer": {"@type": "Answer", "text": "Va segnalato sempre prima della procedura: nella maggior parte dei casi si può eseguire, ma l'indicazione si valuta caso per caso."}}]}</script>
 </head>
@@ -1423,8 +1638,8 @@ footer{background:#4a6964!important}
 <header>
   <div class="wrap">
     <a class="brand" href="./"><img src="img/bp-name-dark.svg" alt=""><span><b>Dr. BEDINO Paolo</b><i>Chirurgo Ortopedico</i></span></a>
-    <button class="menu" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
-    <nav id="nav" aria-label="Menu principale"><a href="./">Benvenuti</a><a href="sedi/">Sedi</a><a href="chi-sono/">Chi sono</a><a href="prestazioni/">Prestazioni</a><a href="contatti/">Contatti</a></nav>
+    <button class="menu" id="menu" aria-expanded="false" aria-controls="nav" aria-label="Menu"><span class="mtx">Menu</span><svg class="hbg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path class="l1" d="M4 7h16"/><path class="l2" d="M4 12h16"/><path class="l3" d="M4 17h16"/></svg></button>
+    <nav id="nav" aria-label="Menu principale"><a href="./">Benvenuti</a><a href="sedi/">Sedi</a><a href="chi-sono/">Chi sono</a><a href="prestazioni/">Prestazioni</a><a href="contatti/">Contatti</a><div class="mq"><a class="btn" href="prenota/">Prenota una visita</a><a class="mqw" href="https://wa.me/393514796900">WhatsApp</a></div></nav>
     <a class="btn" href="prenota/">Prenotare</a>
   </div>
 </header>
@@ -1448,14 +1663,14 @@ footer{background:#4a6964!important}
 
   <div class="sec next">
     <div class="wrap">
-      <div class="head"><h2>Prossime date <span>| Ambulatorio</span></h2><a class="more" href="sedi/">Tutte le sedi →</a></div>
+      <div class="head"><h2>Prossime date <span><i class="hb">| </i>Ambulatorio</span></h2><a class="more" href="sedi/">Tutte le sedi →</a></div>
       <div class="dates4" id="dates"></div>
     </div>
   </div>
 
   <div class="sec aqua">
     <div class="wrap">
-      <div class="head"><h2>Prestazioni <span>| Diagnostiche e terapeutiche</span></h2></div>
+      <div class="head"><h2>Prestazioni <span><i class="hb">| </i>Diagnostiche e terapeutiche</span></h2></div>
       <div class="hsvg" id="svc-home"></div>
     </div>
   </div>
@@ -1536,7 +1751,7 @@ footer{background:#4a6964!important}
     <div class="cv3tx">
       <h1>Paolo Bedino</h1>
       <p class="cv2role">Medico chirurgo, specialista in Ortopedia e Traumatologia</p>
-      <p class="cv2areas">Anca e ginocchio <span>·</span> Traumatologia degli arti inferiori <span>·</span> Terapia infiltrativa</p>
+      <p class="cv2areas"><i class="it">Anca e ginocchio</i> <span>·</span> <i class="it">Traumatologia degli arti inferiori</i> <span>·</span> <i class="it">Terapia infiltrativa</i></p>
       <dl class="cv3dl">
         <div><dt><svg class="cvi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V5a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v16"/><path d="M3 21h18"/><path d="M12 7v6M9 10h6"/><path d="M10 21v-4h4v4"/></svg>Ruolo</dt><dd>Dirigente medico, Ortopedia e Traumatologia · Ospedale di Verduno, ASL CN2, dal 2023</dd></div>
         <div><dt><svg class="cvi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c2 1.5 4 2 6 2s4-.5 6-2v-5"/><path d="M22 9v6"/></svg>Specializzazione</dt><dd>Ortopedia e Traumatologia, Università di Torino · 70/70 e lode, 2024</dd></div>
@@ -1819,7 +2034,7 @@ footer{background:#4a6964!important}
   <div class="wrap">
     <div class="g">
       <div class="flogo"><img src="img/bp-name-white.svg" alt="Bedino Dr Paolo"></div>
-      <div class="ct"><b>+39 351 47 96 900</b><br><b>dr.bedino@gmail.com</b><br>Via Tanaro, 7 · 12060 Verduno CN
+      <div class="ct"><a class="fct" href="tel:+393514796900"><b>+39 351 47 96 900</b></a><br><a class="fct" href="mailto:dr.bedino@gmail.com"><b>dr.bedino@gmail.com</b></a><br>Via Tanaro, 7 · 12060 Verduno CN
         <div class="icons"><a href="https://wa.me/393514796900" aria-label="WhatsApp"><svg viewBox="0 0 448 512" fill="currentColor" aria-hidden="true"><path d="M380.9 97.1c-41.9-42-97.7-65.1-157-65.1-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480 117.7 449.1c32.4 17.7 68.9 27 106.1 27l.1 0c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3 18.6-68.1-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1s56.2 81.2 56.1 130.5c0 101.8-84.9 184.6-186.6 184.6zM325.1 300.5c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8s-14.3 18-17.6 21.8c-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7 .9-6.9-.5-9.7s-12.5-30.1-17.1-41.2c-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2s-9.7 1.4-14.8 6.9c-5.1 5.6-19.4 19-19.4 46.3s19.9 53.7 22.6 57.4c2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4s4.6-24.1 3.2-26.4c-1.3-2.5-5-3.9-10.5-6.6z"/></svg></a><a href="https://www.linkedin.com/in/paolo-bedino-a18594109/" aria-label="LinkedIn"><svg viewBox="0 0 448 512" fill="currentColor" aria-hidden="true"><path d="M100.3 448l-92.9 0 0-299.1 92.9 0 0 299.1zM53.8 108.1C24.1 108.1 0 83.5 0 53.8 0 39.5 5.7 25.9 15.8 15.8s23.8-15.8 38-15.8 27.9 5.7 38 15.8 15.8 23.8 15.8 38c0 29.7-24.1 54.3-53.8 54.3zM447.9 448l-92.7 0 0-145.6c0-34.7-.7-79.2-48.3-79.2-48.3 0-55.7 37.7-55.7 76.7l0 148.1-92.8 0 0-299.1 89.1 0 0 40.8 1.3 0c12.4-23.5 42.7-48.3 87.9-48.3 94 0 111.3 61.9 111.3 142.3l0 164.3-.1 0z"/></svg></a><a href="https://www.instagram.com/dr.bedino" aria-label="Instagram"><svg viewBox="0 0 448 512" fill="currentColor" aria-hidden="true"><path d="M224.3 141a115 115 0 1 0 -.6 230 115 115 0 1 0 .6-230zm-.6 40.4a74.6 74.6 0 1 1 .6 149.2 74.6 74.6 0 1 1 -.6-149.2zm93.4-45.1a26.8 26.8 0 1 1 53.6 0 26.8 26.8 0 1 1 -53.6 0zm129.7 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM399 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"/></svg></a></div></div>
       <div class="lk"><a href="privacy/">Informativa sulla privacy</a><br><a href="note-legali/">Note legali</a></div>
     </div>
@@ -2015,7 +2230,7 @@ document.querySelectorAll(".car").forEach(c=>{const t=c.querySelector(".trk"),n=
 
 (()=>{const t=document.querySelector(".atrk");if(!t)return;const n=t.children.length,tabs=[...document.querySelectorAll(".atab")],p=document.querySelector(".aprev"),x=document.querySelector(".anext");
  const go=i=>t.scrollTo({left:i*t.clientWidth});const cur=()=>Math.round(t.scrollLeft/t.clientWidth);
- const upd=()=>{const i=cur();tabs.forEach((b,k)=>b.classList.toggle("on",k===i));p.disabled=i===0;x.disabled=i===n-1};
+ const upd=()=>{const i=cur();if(matchMedia("(max-width:600px)").matches){const h=t.children[i]?.offsetHeight;if(h)t.style.height=h+"px"}else t.style.height="";tabs.forEach((b,k)=>b.classList.toggle("on",k===i));p.disabled=i===0;x.disabled=i===n-1};
  t.addEventListener("scroll",()=>requestAnimationFrame(upd),{passive:true});tabs.forEach((b,k)=>b.onclick=()=>go(k));p.onclick=()=>go(cur()-1);x.onclick=()=>go(cur()+1);upd()})();
 
 
