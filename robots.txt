@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://drbedino.it/sitemap.xml
+Sitemap: https://www.drbedino.it/sitemap.xml
